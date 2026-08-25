@@ -1,0 +1,7 @@
+[
+  { "id": "mb-1", "name": "MSI PRO B650-P WIFI", "socket": "AM5", "ramType": "DDR5", "formFactor": "ATX", "maxRamSlots": 4, "price": 189 },
+  { "id": "mb-2", "name": "ASUS ROG STRIX Z790-E", "socket": "LGA1700", "ramType": "DDR5", "formFactor": "ATX", "maxRamSlots": 4, "price": 499 },
+  { "id": "mb-3", "name": "Gigabyte B550M DS3H", "socket": "AM4", "ramType": "DDR4", "formFactor": "Micro-ATX", "maxRamSlots": 4, "price": 109 },
+  { "id": "mb-4", "name": "ASRock Z690 Phantom Gaming-ITX", "socket": "LGA1700", "ramType": "DDR5", "formFactor": "Mini-ITX", "maxRamSlots": 2, "price": 279 },
+  { "id": "mb-5", "name": "MSI MAG X670E TOMAHAWK WIFI", "socket": "AM5", "ramType": "DDR5", "formFactor": "ATX", "maxRamSlots": 4, "price": 299 }
+]

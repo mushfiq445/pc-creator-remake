@@ -1,0 +1,7 @@
+[
+  { "id": "gpu-1", "name": "NVIDIA GeForce RTX 4090", "vram": 24, "lengthMm": 336, "tdp": 450, "price": 1599, "benchmarkScore": 40000 },
+  { "id": "gpu-2", "name": "NVIDIA GeForce RTX 4070", "vram": 12, "lengthMm": 242, "tdp": 200, "price": 599, "benchmarkScore": 28000 },
+  { "id": "gpu-3", "name": "AMD Radeon RX 7900 XTX", "vram": 24, "lengthMm": 287, "tdp": 355, "price": 999, "benchmarkScore": 37000 },
+  { "id": "gpu-4", "name": "AMD Radeon RX 7600", "vram": 8, "lengthMm": 204, "tdp": 165, "price": 269, "benchmarkScore": 17000 },
+  { "id": "gpu-5", "name": "Intel Arc A770", "vram": 16, "lengthMm": 269, "tdp": 225, "price": 329, "benchmarkScore": 19000 }
+]

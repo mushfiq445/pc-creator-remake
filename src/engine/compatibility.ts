@@ -1,4 +1,4 @@
-import { PCBuild, ValidationResult } from '../types/hardware';
+import type { PCBuild, ValidationResult } from '../types/hardware';
 
 export function validatePCBuild(build: PCBuild): ValidationResult {
   const errors: string[] = [];

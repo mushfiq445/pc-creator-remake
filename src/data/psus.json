@@ -1,0 +1,7 @@
+[
+  { "id": "psu-1", "name": "Corsair RM750e", "wattage": 750, "price": 99 },
+  { "id": "psu-2", "name": "Corsair RM850x", "wattage": 850, "price": 129 },
+  { "id": "psu-3", "name": "EVGA SuperNOVA 1000 G6", "wattage": 1000, "price": 189 },
+  { "id": "psu-4", "name": "Seasonic FOCUS Plus 550W", "wattage": 550, "price": 89 },
+  { "id": "psu-5", "name": "be quiet! Dark Power 13 1300W", "wattage": 1300, "price": 289 }
+]

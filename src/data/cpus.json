@@ -1,0 +1,7 @@
+[
+  { "id": "cpu-1", "name": "AMD Ryzen 5 7600X", "socket": "AM5", "baseClock": 4.7, "tdp": 105, "price": 249, "benchmarkScore": 25000 },
+  { "id": "cpu-2", "name": "AMD Ryzen 7 7800X3D", "socket": "AM5", "baseClock": 4.2, "tdp": 120, "price": 449, "benchmarkScore": 34000 },
+  { "id": "cpu-3", "name": "Intel Core i5-13600K", "socket": "LGA1700", "baseClock": 3.5, "tdp": 125, "price": 319, "benchmarkScore": 31000 },
+  { "id": "cpu-4", "name": "Intel Core i9-14900K", "socket": "LGA1700", "baseClock": 3.2, "tdp": 253, "price": 589, "benchmarkScore": 45000 },
+  { "id": "cpu-5", "name": "AMD Ryzen 5 5600X", "socket": "AM4", "baseClock": 3.7, "tdp": 65, "price": 159, "benchmarkScore": 21000 }
+]
