@@ -1,0 +1,7 @@
+[
+  { "id": "case-1", "name": "Corsair 4000D Airflow", "supportedFormFactors": ["ATX", "Micro-ATX", "Mini-ITX"], "maxGpuLength": 360, "price": 89 },
+  { "id": "case-2", "name": "Fractal Design Meshify 2", "supportedFormFactors": ["ATX", "Micro-ATX", "Mini-ITX"], "maxGpuLength": 467, "price": 159 },
+  { "id": "case-3", "name": "Cooler Master MasterBox Q300L", "supportedFormFactors": ["Micro-ATX", "Mini-ITX"], "maxGpuLength": 360, "price": 49 },
+  { "id": "case-4", "name": "NZXT H1 V2", "supportedFormFactors": ["Mini-ITX"], "maxGpuLength": 324, "price": 399 },
+  { "id": "case-5", "name": "Lian Li O11 Dynamic EVO", "supportedFormFactors": ["ATX", "Micro-ATX", "Mini-ITX"], "maxGpuLength": 422, "price": 159 }
+]
