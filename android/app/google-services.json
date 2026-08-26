@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "934146752933",
+    "project_id": "nazah-c2485",
+    "storage_bucket": "nazah-c2485.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934146752933:android:22e71f01369a86badce84c",
+        "android_client_info": {
+          "package_name": "com.example.nazah_jewelry"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaP9F4tgIOT9jt6RNKOXZCaIhtL_myKrM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
